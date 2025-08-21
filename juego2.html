@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego del Gusanito</title>
+  <style>
+    body {
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      color: white;
+      font-family: Arial, sans-serif;
+      flex-direction: column;
+    }
+
+    canvas {
+      background: #111;
+      border: 2px solid #fff;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .botones {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .reiniciar {
+      background: #1875ff;
+      color: white;
+    }
+
+    .volver {
+      background: #f35050;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>🐍 Juego del Gusanito</h1>
+  <canvas id="gameCanvas" width="400" height="400"></canvas>
+  <p>Usa las flechas ⬆️⬇️⬅️➡️ para mover al gusanito</p>
+
+  <div class="botones">
+    <button class="reiniciar" onclick="reiniciarJuego()">🔄 Reiniciar</button>
+    <button class="volver" onclick="volverPrincipal()">⬅️ Volver al Juego Principal</button>
+  </div>
+
+  <script src="snake.js"></script>
+</body>
+</html>
